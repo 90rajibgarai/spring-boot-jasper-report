@@ -16,7 +16,7 @@
 
 	<properties>
 		<java.version>1.8</java.version>
-		<jasper.version>6.9.0</jasper.version>
+		<jasper.version>7.0.4</jasper.version>
 	</properties>
 
 	<dependencies>
